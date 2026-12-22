@@ -1,4 +1,6 @@
-🇮🇳 Indian Startup Funding Analysis
+# Indian Startup Funding Analysis
+
+Course submission files for the Indian startup funding analysis. The portfolio version of this project is [Indian-Startup-Funding-Analysis](https://github.com/Navya2057/Indian-Startup-Funding-Analysis).
 
 📌 Project Overview
 
